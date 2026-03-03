@@ -1,3 +1,18 @@
 [
-   
+    {
+        "teacher_id": "T001",
+        "name": "Rakesh",
+        "age": 35,
+        "email": "rakesh@gmail.com",
+        "subject": "FSWD",
+        "salary": 50000.0
+    },
+    {
+        "teacher_id": "T002",
+        "name": "Mukesh",
+        "age": 37,
+        "email": "mukesh@gmail.com",
+        "subject": "CS",
+        "salary": 100000.0
+    }
 ]

@@ -6,13 +6,49 @@
         "email": "nikhil@gmail.com",
         "courses": [
             "Chemistry",
-            "Physics"
+            "Physics",
+            "FSWD",
+            "CS"
         ],
         "grades": {
             "Chemistry": 9.8,
-            "Physics": 10.0
+            "Physics": 10.0,
+            "FSWD": 9.8,
+            "CS": 9.9
         },
         "attendance": [
+            [
+                "2026-03-03",
+                "Present"
+            ],
+            [
+                "2026-03-03",
+                "Present"
+            ],
+            [
+                "2026-03-03",
+                "Present"
+            ]
+        ]
+    },
+    {
+        "student_id": "S002",
+        "name": "Meet",
+        "age": 25,
+        "email": "meet@gmail.com",
+        "courses": [
+            "FSWD",
+            "CS"
+        ],
+        "grades": {
+            "FSWD": 8.9,
+            "CS": 5.0
+        },
+        "attendance": [
+            [
+                "2026-03-03",
+                "Present"
+            ],
             [
                 "2026-03-03",
                 "Present"

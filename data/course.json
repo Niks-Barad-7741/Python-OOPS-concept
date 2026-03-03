@@ -1,3 +1,22 @@
 [
-    
+    {
+        "course_id": "C001",
+        "name": "FSWD",
+        "teacher_id": "T001",
+        "max_students": 30,
+        "enrolled_students": [
+            "S001",
+            "S002"
+        ]
+    },
+    {
+        "course_id": "C002",
+        "name": "CS",
+        "teacher_id": "T002",
+        "max_students": 30,
+        "enrolled_students": [
+            "S001",
+            "S002"
+        ]
+    }
 ]
