@@ -1,12 +1,3 @@
 {
-    "C001": {
-        "course_name": "Chemistry",
-        "teacher": "bhondu",
-        "grades": []
-    },
-    "C002": {
-        "course_name": "Physics",
-        "teacher": "chaman",
-        "grades": []
-    }
+    
 }

@@ -18,25 +18,5 @@
                 "Present"
             ]
         ]
-    },
-    {
-        "student_id": "S002",
-        "name": "Chomu",
-        "age": 20,
-        "email": "chomu@gmail.com",
-        "courses": [
-            "Chemistry",
-            "Physics"
-        ],
-        "grades": {
-            "Chemistry": 8.0,
-            "Physics": 9.0
-        },
-        "attendance": [
-            [
-                "2026-03-03",
-                "Present"
-            ]
-        ]
     }
 ]
